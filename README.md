@@ -1,7 +1,7 @@
 <h1 align="center">Hi , I'm Mohamed Tamer "Midooo"</h1>
 <h3 align="center">Junior Data Analyst | BSc in Data Science & AI (UST-ZC’28) | Flutter & Java Developer</h3>
 
-- 🔭 I’m currently working on **My Portfolio**
+- 🔭 I’m currently working on **DataPilot AI**
 
 - 🌱 I’m currently learning **Cyber Security**
 

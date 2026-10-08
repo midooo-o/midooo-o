@@ -3,9 +3,9 @@
 
 - 🔭 I’m currently working on **Nexalyt**
 
-- 🌱 I’m currently learning **Cyber Security**
+- 🌱 I’m currently learning **Cyber Security and Red Teaming**
 
-- 💬 Ask me about **Data Science**
+- 💬 Ask me about **Data Science and Cyber Security**
 
 - 📫 How to reach me **mo.tamer3655@gmail.com**
 

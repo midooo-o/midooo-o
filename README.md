@@ -1,20 +1,75 @@
-<h1 align="center">Hi , I'm Mohamed Tamer "Midooo"</h1>
-<h3 align="center">Junior Data Analyst | BSc in Data Science & AI (UST-ZC’28) | Flutter & Java Developer</h3>
+<div align="center">
 
-- 🔭 I’m currently working on **Nexalyt**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0b1a10&height=170&text=MIDOOO&fontColor=00FF41&fontSize=86&fontAlignY=42&animation=twinkling&desc=curious%20by%20default%2C%20root%20by%20ambition&descSize=18&descAlignY=78" alt="MIDOOO: curious by default, root by ambition" width="100%" />
 
-- 🌱 I’m currently learning **Cyber Security and Red Teaming**
+<img src="pet.svg" alt="byte, my pet robot, says hi" width="88%" />
 
-- 💬 Ask me about **Data Science and Cyber Security**
+<a href="https://midoo.dev"><img src="https://img.shields.io/badge/the_full_story-midoo.dev-00FF41?style=for-the-badge&labelColor=0d1117" alt="The full story on midoo.dev" /></a>
+<a href="https://www.linkedin.com/in/mtamerr/"><img src="https://img.shields.io/badge/LinkedIn-mtamerr-00FF41?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=0d1117" alt="LinkedIn" /></a>
+<img src="https://komarev.com/ghpvc/?username=midooo-o&style=for-the-badge&color=00FF41&label=intrusions+detected" alt="Profile views" />
 
-- 📫 How to reach me **mo.tamer3655@gmail.com**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/mtamerr/?lipi=urn%3ali%3apage%3ad_flagship3_profile_view_base_contact_details%3bx0tp18rhrgmfo71bsvlrva%3d%3d" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/mtamerr/?lipi=urn%3ali%3apage%3ad_flagship3_profile_view_base_contact_details%3bx0tp18rhrgmfo71bsvlrva%3d%3d" height="30" width="40" /></a>
-<a href="https://fb.com/محمد تامر" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="محمد تامر" height="30" width="40" /></a>
-<a href="https://instagram.com/1am.mido" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="1am.mido" height="30" width="40" /></a>
+```text
+$ man midooo
+
+MIDOOO(1)                    Human Manual                    MIDOOO(1)
+
+NAME
+       midooo - curious human, AI student, red teamer in training
+
+SYNOPSIS
+       midooo [--break-it] [--understand-it] [--build-it-better]
+
+DESCRIPTION
+       Runs on curiosity. Treats every system as a puzzle and every
+       "that's not possible" as a feature request.
+
+       Spends the day teaching machines to find patterns, and the
+       night learning how those same machines get fooled.
+
+OPTIONS
+       --break-it
+              Default mode. Pokes the thing to see what happens.
+
+       --understand-it
+              Reads the source when the docs run out.
+
+       --build-it-better
+              Rebuilds it with the hole closed.
+
+BUGS
+       Opens one more tab "just to check something".
+       Says "five more minutes" at the start of an hour.
+
+SEE ALSO
+       midoo.dev(1), linkedin.com/in/mtamerr(1)
+```
+
+### `$ git log --since="1 year ago" --stat`
+
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=midooo-o&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00FF41&icon_color=00FF41&text_color=c9d1d9&ring_color=00FF41&custom_title=midooo%20%2F%2F%20activity" alt="GitHub activity stats" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=midooo-o&theme=dark&background=0d1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=c9d1d9&dates=8b949e&hide_border=true" alt="Commit streak" width="49%" />
+</div>
+
+### `$ ./snake --eat commits`
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/midooo-o/midooo-o/output/github-snake-dark.svg" alt="A snake eating my contribution graph" width="100%" />
+</div>
+
+### `$ cat rules.txt`
+
+> **01** &nbsp; Security isn't a feature you add. It's a question you keep asking.
+>
+> **02** &nbsp; Every AI model is also an attack surface.
+>
+> **03** &nbsp; Break things to learn them, but only with permission.
+
+<br/>
+
+<p align="center">
+  <i>"The quieter you become, the more you are able to hear."</i><br/>
+  <code>// session terminated. see you in the logs 👾</code>
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>

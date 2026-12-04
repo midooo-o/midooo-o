@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-label="byte, midooo's hacker pet robot, floating next to a speech bubble">
+  <title>byte: midooo's pet bot</title>
+  <style>
+    .mono { font-family: 'Fira Code','JetBrains Mono','Courier New',monospace; }
+
+    /* floating body + matching shadow */
+    .bot    { animation: bob 3.2s ease-in-out infinite; }
+    .shadow { animation: shrink 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes bob    { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    @keyframes shrink { 0%,100% { transform: scaleX(1); opacity: .45; } 50% { transform: scaleX(.75); opacity: .25; } }
+
+    /* eyes blink every 4s */
+    .eye { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+    @keyframes blink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+
+    .cursor  { animation: flash 1s steps(1) infinite; }
+    @keyframes flash { 50% { opacity: 0; } }
+
+    .antenna { animation: pulse 1.6s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+
+    /* chest LEDs light up in sequence, like commits landing */
+    .led { animation: led 1.8s infinite; opacity: .2; }
+    .led2 { animation-delay: .3s; } .led3 { animation-delay: .6s; }
+    @keyframes led { 0%,40%,100% { opacity: .2; } 15% { opacity: 1; } }
+
+    .flame { transform-box: fill-box; transform-origin: top center; animation: flicker .25s ease-in-out infinite alternate; }
+    @keyframes flicker { from { transform: scaleY(.7); opacity: .7; } to { transform: scaleY(1.1); opacity: 1; } }
+
+    .wave { transform-box: fill-box; transform-origin: top center; animation: wave 6s ease-in-out infinite; }
+    @keyframes wave { 0%,70%,100% { transform: rotate(0); } 75% { transform: rotate(-35deg); } 80% { transform: rotate(-10deg); } 85% { transform: rotate(-35deg); } 90% { transform: rotate(0); } }
+
+    /* speech bubble lines take turns */
+    .say { opacity: 0; animation: say 12s infinite both; }
+    .say2 { animation-delay: 4s; } .say3 { animation-delay: 8s; }
+    @keyframes say { 0% { opacity: 0; } 3%,30% { opacity: 1; } 33%,100% { opacity: 0; } }
+
+    .dot { animation: pulse 1.6s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bot,.shadow,.eye,.cursor,.antenna,.led,.flame,.wave,.say,.dot { animation: none; }
+      .led { opacity: 1; }
+      .say1 { opacity: 1; }
+    }
+  </style>
+
+  <!-- shadow on the floor -->
+  <ellipse class="shadow" cx="150" cy="238" rx="48" ry="7" fill="#00FF41" opacity=".45"/>
+
+  <g class="bot">
+    <!-- thruster flame -->
+    <path class="flame" d="M140 184 L160 184 L150 212 Z" fill="#00FF41"/>
+    <path class="flame" d="M145 184 L155 184 L150 200 Z" fill="#c9ffd9"/>
+
+    <!-- antenna -->
+    <line x1="150" y1="48" x2="150" y2="30" stroke="#00FF41" stroke-width="3" stroke-linecap="round"/>
+    <circle class="antenna" cx="150" cy="25" r="6" fill="#00FF41"/>
+
+    <!-- ears -->
+    <rect x="90" y="72" width="10" height="26" rx="3" fill="#0a5f22"/>
+    <rect x="200" y="72" width="10" height="26" rx="3" fill="#0a5f22"/>
+
+    <!-- head -->
+    <rect x="100" y="48" width="100" height="74" rx="18" fill="#21262d" stroke="#00FF41" stroke-width="2.5"/>
+    <rect x="112" y="60" width="76" height="50" rx="9" fill="#0d1117"/>
+    <rect class="eye" x="127" y="72" width="13" height="15" rx="3" fill="#00FF41"/>
+    <rect class="eye" x="160" y="72" width="13" height="15" rx="3" fill="#00FF41"/>
+    <text x="142" y="104" class="mono" font-size="11" fill="#00FF41">&gt;<tspan class="cursor">_</tspan></text>
+
+    <!-- neck + body -->
+    <rect x="140" y="122" width="20" height="6" fill="#0a5f22"/>
+    <rect x="116" y="128" width="68" height="56" rx="12" fill="#21262d" stroke="#00FF41" stroke-width="2.5"/>
+    <rect x="128" y="140" width="44" height="14" rx="4" fill="#0d1117"/>
+    <circle class="led led1" cx="138" cy="147" r="3.5" fill="#00FF41"/>
+    <circle class="led led2" cx="150" cy="147" r="3.5" fill="#00FF41"/>
+    <circle class="led led3" cx="162" cy="147" r="3.5" fill="#00FF41"/>
+    <rect x="132" y="162" width="36" height="4" rx="2" fill="#0a5f22"/>
+    <rect x="132" y="170" width="24" height="4" rx="2" fill="#0a5f22"/>
+
+    <!-- arms -->
+    <rect x="100" y="134" width="12" height="34" rx="6" fill="#21262d" stroke="#00FF41" stroke-width="2"/>
+    <rect class="wave" x="188" y="134" width="12" height="34" rx="6" fill="#21262d" stroke="#00FF41" stroke-width="2"/>
+  </g>
+
+  <!-- speech bubble -->
+  <path d="M262 70 Q262 56 276 56 H608 Q622 56 622 70 V146 Q622 160 608 160 H276 Q262 160 262 146 V118 L232 108 L262 98 Z"
+        fill="#0d1117" stroke="#00FF41" stroke-width="2"/>
+  <text x="282" y="82" class="mono" font-size="13" fill="#4f9d69">byte@midooo:~$</text>
+  <text class="say say1 mono" x="282" y="118" font-size="17" fill="#e6edf3">hi, I'm byte. midooo's pet bot.</text>
+  <text class="say say2 mono" x="282" y="118" font-size="17" fill="#e6edf3">scanned this profile: 0 bugs.</text>
+  <text class="say say3 mono" x="282" y="118" font-size="17" fill="#e6edf3">feed me commits. I get hungry.</text>
+  <text class="say say2 mono" x="282" y="142" font-size="13" fill="#4f9d69">...that's suspicious.</text>
+
+  <!-- status line -->
+  <circle class="dot" cx="288" cy="196" r="5" fill="#00FF41"/>
+  <text x="302" y="201" class="mono" font-size="14" fill="#c9d1d9">online  |  mood: curious  |  hp: 100%</text>
+</svg>

@@ -12,6 +12,11 @@ on:
 permissions:
   contents: write
 
+# never run two snake builds at once; a newer run replaces an older one
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
 jobs:
   generate:
     runs-on: ubuntu-latest

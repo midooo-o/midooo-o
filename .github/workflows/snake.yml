@@ -6,8 +6,6 @@ on:
   schedule:
     - cron: "0 0 * * *"   # daily at 00:00 UTC
   workflow_dispatch:       # run it by hand from the Actions tab
-  push:
-    branches: [main]
 
 permissions:
   contents: write

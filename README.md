@@ -56,7 +56,10 @@ SEE ALSO
 ### `$ ./snake --eat commits`
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/midooo-o/midooo-o/output/github-snake-dark.svg" alt="A snake eating my contribution graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/midooo-o/midooo-o/output/github-snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/midooo-o/midooo-o/output/github-snake-dark.svg" alt="A snake eating my contribution graph" width="100%" />
+  </picture>
 </div>
 
 ### `$ cat rules.txt`
